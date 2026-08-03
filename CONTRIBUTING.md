@@ -35,6 +35,20 @@ Each folder represents a knowledge domain.
 
 ---
 
+## Folder Convention
+
+Every knowledge folder must contain a `README.md`.
+
+The `README.md` serves as the landing page for the domain and should include:
+
+- A short introduction
+- A structured learning path
+- Links to all topic files
+- Any prerequisites or related domains
+
+Topic files should be numbered (`01-`, `02-`, ...) to reflect the recommended learning order.
+
+
 # Topic File Naming
 
 Every topic is a separate markdown file.
