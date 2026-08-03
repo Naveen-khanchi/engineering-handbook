@@ -1,7 +1,5 @@
 # Kafka
 
-Kafka-related areas for this handbook.
+Kafka topics migrated from the source document.
 
 ## Topics
-
-- [ ] Topics will be added here.

@@ -4,4 +4,5 @@ Programming language and application-development areas.
 
 ## Topics
 
-- [ ] Topics will be added here.
+- [PHP](php/README.md)
+- [Laravel](laravel/README.md)
